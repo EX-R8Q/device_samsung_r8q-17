@@ -22,7 +22,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from r8q device
 $(call inherit-product, device/samsung/r8q/device.mk)
 
-# Inherit some common Lineage stuff
+# Inherit some common Evo-X stuff
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 # Boot animation
@@ -37,6 +37,19 @@ PRODUCT_MODEL := SM-G780G
 PRODUCT_MANUFACTURER := samsung
 
 PRODUCT_GMS_CLIENTID_BASE := android-samsung
+
+# Evo-X Build flags
+EVO_BUILD_TYPE := Unofficial
+WITH_GMS := false
+BUILD_BCR := true
+TARGET_HAS_UDFPS := true
+TARGET_INCLUDE_BOOT_ANIMATIONS := true
+TARGET_DISABLE_EPPE := true
+TARGET_INCLUDE_GRAMOPHONE := false
+TARGET_INCLUDE_VIPERFX := false
+BYPASS_CHARGE_SUPPORTED := true
+TARGET_ENABLE_BLUR := true
+PERF_ANIM_OVERRIDE := false
 
 # Use the latest approved GMS identifiers
 PRODUCT_BUILD_PROP_OVERRIDES += \
