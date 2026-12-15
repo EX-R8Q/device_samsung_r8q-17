@@ -51,6 +51,9 @@ BYPASS_CHARGE_SUPPORTED := true
 TARGET_ENABLE_BLUR := true
 PERF_ANIM_OVERRIDE := false
 
+# Evo-X keys
+include vendor/evolution-priv/keys/keys.mk
+
 # Use the latest approved GMS identifiers
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="r8qxx-user 13 TP1A.220624.014 G780GXXSHEYJ1 release-keys" \
