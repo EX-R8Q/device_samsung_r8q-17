@@ -54,6 +54,10 @@ PERF_ANIM_OVERRIDE := false
 # Evo-X keys
 include vendor/evolution-priv/keys/keys.mk
 
+# Dolby
+$(call inherit-product, vendor/dolby/dolby-setup.mk)
+TARGET_SUPPORTS_DOVI := true
+
 # Use the latest approved GMS identifiers
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="r8qxx-user 13 TP1A.220624.014 G780GXXSHEYJ1 release-keys" \
